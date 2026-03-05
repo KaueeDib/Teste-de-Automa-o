@@ -12,7 +12,7 @@ pyautogui.write("Chrome")
 pyautogui.press("enter")
 pyautogui.write(link)
 pyautogui.press("enter")
-time.sleep (1)blabla@gmail.com  Santos1912  
+time.sleep (1) 
 
 
 #Passo  :Fazer Login
