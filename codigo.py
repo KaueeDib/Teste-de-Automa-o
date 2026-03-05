@@ -6,7 +6,7 @@ import time
 
 #Passo 1: Abrir o site
 pyautogui.PAUSE = 0.5
-link = "https://dMOLO000251lp.hashtagtreinamentos.com/python/intensivao/login"
+link = "https://dlp.hashtagtreinamentos.com/python/intensivao/login"
 pyautogui.press("win")
 pyautogui.write("Chrome")
 pyautogui.press("enter")
